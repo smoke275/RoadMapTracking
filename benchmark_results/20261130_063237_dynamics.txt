@@ -1,0 +1,5 @@
+# poly9  seeds=20  duration=180s  Params(scale=0.05, plan_dt=0.2, ctrl_dt=0.03333333333333333, v_p=0.8, v_e=1.0, hold_dist=2.0, kp=1.0, kd=0.8, v_max=1.5, a_max=2.5, tau=0.4, w_max=2.0, aw_max=6.0, k_theta=3.0, vel_gain=1.0, tau_att=0.8, budget_cap=0.5)
+model       strategy                   aRMS         aPeak          sat%       rev/min         lag m         held%      %LOS veh     %LOS plan         alpha      outside%        v_virt
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+hexacopter  geo-follow           0.20±0.08     1.04±0.26     0.02±0.07     1.62±0.80     0.75±0.41     0.00±0.00    88.37±9.02    93.27±9.70     1.73±0.46     0.09±0.37     0.49±0.27 
+
