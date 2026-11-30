@@ -96,8 +96,8 @@ def main():
             ax.text(S_STAR[k] + dx, y_pos, lbl, ha=ha, va='top',
                     fontsize=9, color='0.35')
 
-    styles = {('minmax-alpha'): dict(color='C0', marker='o', label='Min-Max'),
-              ('minmax-alpha-vis'): dict(color='C1', marker='s', label='Min-Max +Vis')}
+    styles = {('minmax-alpha'): dict(color='C0', marker='o', label='RCTT'),
+              ('minmax-alpha-vis'): dict(color='C1', marker='s', label='RCTT+Vis')}
 
     ax = axes[0]
     for s, sty in styles.items():
@@ -110,8 +110,8 @@ def main():
     ax = axes[1]
     esc = load_escaping_sweep()
     e_ratios = list(esc)
-    for s, sty in [('minmax-alpha', dict(color='C0', marker='o', label='Min-Max')),
-                   ('minmax-alpha-vis', dict(color='C9', marker='s', label='+Vis')),
+    for s, sty in [('minmax-alpha', dict(color='C0', marker='o', label='RCTT')),
+                   ('minmax-alpha-vis', dict(color='C9', marker='s', label='RCTT+Vis')),
                    ('geo-follow', dict(color='C2', marker='^', label='Geo-Follow')),
                    ('greedy-los', dict(color='C3', marker='v', label='Greedy-LOS'))]:
         ax.plot(e_ratios, [esc[r].get(s) for r in e_ratios], lw=1.5, ms=3.8, **sty)
